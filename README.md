@@ -12,6 +12,7 @@ Supports full port scanning, service enumeration, version detection, and optiona
 7. Modular and extensible architecture
 
 # Project Structure
+```
 |-scanner/
 | |-nmap_scanner.py
 | |-result_parser.py
@@ -20,11 +21,11 @@ Supports full port scanning, service enumeration, version detection, and optiona
 |-reports/
 |-main.py
 |-requirements.txt
-
+```
 # Installation & Requirements
-Python (3.8+)
-Nmap (Installed & added to PATH)
-OS (Windows/ Linux/ MacOS)
+- Python (3.8+)
+- Nmap (Installed & added to PATH)
+- OS (Windows/ Linux/ MacOS)
 
 # Install dependencies
 ```
@@ -37,15 +38,15 @@ nmap --version
 ```
 
 # Usage
-## Basic scan
+### Basic scan
 ```
 python main.py --target <IP>
 ```
-## Scan with vulnerability scripts
+### Scan with vulnerability scripts
 ```
 python main.py --target <IP> --vuln
 ```
-## Output to custom folders
+### Output to custom folders
 ```
 python main.py --target <IP> --output-dir raw --report-dir reports
 ```
