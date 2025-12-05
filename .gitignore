@@ -1,0 +1,36 @@
+# Python cache / build files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Virtual environment folders
+venv/
+env/
+.venv/
+
+# OS temporary files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
+
+# Scan output artifacts
+outputs/
+reports/
+
+# Environment/config files
+*.env
+config.yaml
+scanner_config.yaml
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# IDE project files
+.idea/
+*.iml
